@@ -1,0 +1,95 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "define.generated.h"
+
+
+
+UENUM(BlueprintType)
+enum class EPLAYER_STATE : uint8
+{
+	IDLE,
+	MOVE,
+	JUMP,
+	FALL,
+	DASH,
+	ATTACK_RANGE,
+	ATTACK_MELEE,
+	RELOAD,
+	DEAD,
+	INTERACTION,
+	GRAPPLINGHOOK,
+	END
+};
+
+UENUM(BlueprintType)
+enum class EENEMY_STATE : uint8
+{
+	IDLE,
+	MOVE,
+	JUMP,
+	FALL,
+	GUARD,
+	ATTACK,
+	RANGE_ATTACK,
+	IMPACT_WEAK,
+	IMPACT_STRONG,
+	GUARD_BREAK,
+	KNOCK_DOWN,
+	DEAD,
+	DODGE,
+	WAIT,
+	NONE,
+	END
+};
+
+UENUM(BlueprintType)
+enum class EEQUIPMENT_STATE : uint8
+{
+	NONE,
+	PISTOL,
+	RIFLE,
+	SHOTGUN,
+	SWORD,
+	END
+};
+
+UENUM(BlueprintType)
+enum class EITEM_TYPE : uint8
+{
+	CONSUMABLE,
+	BUFF,
+	EQUIPMENT,
+	END
+};
+
+UENUM(BlueprintType)
+enum class EITEM_ID : uint8
+{
+	CI_POTION_SMALL,
+	CI_POTION_MID,
+	CI_POTION_LARGE,
+	END
+};
+
+UENUM(BlueprintType)
+enum class ESTOPBULLETTYPE : uint8
+{
+	NONE,
+	STOPALLBULLETSINCLUDEPLAYERS,
+	STOPALLBOSSBULLETS,
+	STOPALLENEMYBULLETS,
+	STOPALLPLAYERBULLETS,
+	END
+};
+
+UENUM(BlueprintType)
+enum class EBUFFTYPE : uint8
+{
+	NONE,
+	DAMAGERATIO,
+	DEFENSERATIO,
+	MOVEMENTSPEED,
+	ATTACKSPEEDRATIO,
+	END
+};
